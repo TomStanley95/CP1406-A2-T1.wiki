@@ -1,8 +1,11 @@
 # Group Agreement
 ##List the names, contact details and Git-Hub usernames of each member of your team. 
-Tom Stanley (TomStanley95) - Present
-Braydon Luther (Braydon Luther) - Present 
-Thomas Uren (ThomasUren1) - Absent 
+Tom Stanley (TomStanley95) - Present  
+
+Braydon Luther (Braydon Luther) - Present  
+
+Thomas Uren (ThomasUren1) - Absent  
+
 ##What preferred methods of communication has your team decided on?
 Facebook, Slack.
 (Make a meeting schedule as we go and add in at the end.)
