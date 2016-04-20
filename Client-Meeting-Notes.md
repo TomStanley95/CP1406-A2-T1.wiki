@@ -1,5 +1,5 @@
 # Client Meeting Notes 
-Client meeting notes taken from the two videos found at both with client meeting in the name <https://learnjcu.jcu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_73744_1&content_id=_2048496_1&mode=reset>
+Client meeting notes taken from the two videos found at the adress listed below ,both with client meeting in the name <https://learnjcu.jcu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_73744_1&content_id=_2048496_1&mode=reset>
 ## Functionality 
 take donations  
 
