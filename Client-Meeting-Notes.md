@@ -64,5 +64,5 @@ Younger people attending
 Successful If more people attend the events or use the call to action to button
 
 
-## Random Shit she talked about or was talked about by students/ Lindsey 
+## Random things she talked about or was talked about by students/ Lindsey 
 Member ship benefits. Put yourself in the website with a user story. Interested in becoming a benefactor. Money for?  Get more cultured. What it sounds like. Get more supports/ sponsors.
